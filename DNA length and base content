@@ -1,0 +1,4 @@
+dna = "ATCGATCGATCG"
+print("序列长度:", len(dna))
+gc_content = (dna.count('G') + dna.count('C')) / len(dna)
+print("GC含量:", gc_content)
